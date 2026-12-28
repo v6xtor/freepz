@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PrezaoFree.MainPage"
+             BackgroundColor="#080808"
+             Title="Prezao Free Monitor">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="PREZAO FREE" TextColor="#FF263D" FontSize="30"
+                   FontAttributes="Bold" HorizontalOptions="Center" />
+            <Label Text="MONITOR ANDROID" TextColor="#AAAAAA"
+                   HorizontalOptions="Center" />
+            <Frame BackgroundColor="#19090D" BorderColor="#8B101B"
+                   CornerRadius="16" Padding="18">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="STATUS DO MONITOR" TextColor="#FF5263"
+                           FontAttributes="Bold" />
+                    <Label x:Name="StatusLabel" Text="Aguardando ativação"
+                           TextColor="White" FontSize="20" />
+                    <Label x:Name="PackageLabel" Text="Aplicativo não detectado"
+                           TextColor="#AAAAAA" />
+                    <Label x:Name="ScreenLabel" Text="Tela não identificada"
+                           TextColor="White" />
+                    <Label x:Name="EventLabel" Text="Aguardando eventos"
+                           TextColor="#AAAAAA" />
+                    <Label x:Name="UpdateLabel" Text="Sem atualizações"
+                           TextColor="#888888" FontSize="12" />
+                </VerticalStackLayout>
+            </Frame>
+            <Button Text="CONFIGURAR ACESSIBILIDADE"
+                    BackgroundColor="#B51025" TextColor="White"
+                    Clicked="OnAccessibilityClicked" />
+            <Button Text="ABRIR PREZÃO FREE"
+                    BackgroundColor="#292929" TextColor="White"
+                    Clicked="OnOpenPrezaoClicked" />
+            <Button Text="ATUALIZAR STATUS"
+                    BackgroundColor="#292929" TextColor="White"
+                    Clicked="OnRefreshClicked" />
+            <Label Text="O monitor registra eventos básicos disponibilizados pelo Android. Não clica em anúncios nem altera recompensas."
+                   TextColor="#888888" FontSize="12"
+                   HorizontalTextAlignment="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
